@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#381c29">
+  <title>Frohe Weihnachten!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="fairy-lights" aria-hidden="true"></div>
+  <header><a class="brand" href=""><span>✧</span> BESCHERUNG</a><button id="reset" class="quiet">↻ &nbsp; Neu verpacken</button></header>
+  <main>
+    <section id="opening" class="opening" aria-label="Weihnachtsgruss">
+      <div class="opening-copy">
+        <div class="eyebrow intro-line">FÜR MAMA, PAPA UND MEINEN BRUDER</div>
+        <h1><span class="intro-line">Frohe Weihnachten,</span><em class="intro-line">ihr drei!</em></h1>
+        <p class="intro"><span class="intro-line">Für jeden von euch liegt ein Päckchen bereit.</span><span class="intro-line">Wer fängt an?</span></p>
+      </div>
+      <button id="skip-intro" class="quiet">Zu den Geschenken</button>
+    </section>
+    <div id="presents" hidden>
+    <h2 class="presents-title" tabindex="-1">Sucht euer Päckchen aus.</h2>
+    <nav class="recipients" aria-label="Direkt zum P?ckchen"></nav>
+    <section class="gifts" aria-label="Eure drei Weihnachtspäckchen"></section>
+    <div class="bottom"><span class="stars" aria-hidden="true">✧ &nbsp; ✧ &nbsp; ✧</span><p id="status" role="status">Wer fängt an?</p><span id="count">0 von 3 Päckchen ausgepackt</span></div>
+    </div>
+    <section id="love-note" class="love-note" aria-labelledby="note-title" hidden>
+      <span class="seal" aria-hidden="true">✦</span>
+      <p class="eyebrow">ALLES AUSGEPACKT</p>
+      <h2 id="note-title" tabindex="-1">Viel Spass mit euren Geschenken!</h2>
+      <p>Ich hoffe, für jeden war etwas Passendes dabei.</p>
+      
+    </section>
+  </main>
+  <footer>FÜR DIE FAMILIE <span>✧</span> FROHE WEIHNACHTEN</footer>
+  <dialog id="viewer" aria-labelledby="caption"><button id="close" class="quiet" aria-label="Bild schliessen">✕</button><img alt=""><p id="caption"></p></dialog>
+  <script src="gifts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
