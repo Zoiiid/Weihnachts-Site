@@ -27,6 +27,10 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Set custom domain
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PATCH "repos/${GITHUB_REPOSITORY}/pages" -f cname=weihnachten.marvintalkscyber.com
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
