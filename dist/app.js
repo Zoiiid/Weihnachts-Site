@@ -145,7 +145,7 @@ function build() {
     function untie() {
       if(state !== 'wrapped') return;
       state = 'untying';card.classList.add('untying');ribbon.disabled = true;
-      hint.textContent = 'Wisch seitlich ?ber das Papier oder tippe auf ?Automatisch auspacken?.';
+      hint.textContent = 'Wisch seitlich über das Papier oder tippe auf "Automatisch auspacken".';
       action.setAttribute('aria-label', 'Automatisch auspacken ? ' + gift.recipient);
       action.textContent = 'Automatisch auspacken';
       action.focus({preventScroll: true});
